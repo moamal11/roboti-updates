@@ -1,0 +1,12 @@
+Origin: Roboti
+Label: Roboti
+Suite: trixie
+Codename: trixie
+Architectures: amd64 all
+Components: main
+Acquire-By-Hash: yes
+Date: Sun, 06 Dec 2026 12:40:38 GMT
+Valid-Until: Tue, 05 Jan 2027 12:42:38 GMT
+SHA256:
+ 22724cdb6d0f354a17b6ea30438d45e01209c38a03a644bdf77820161b8fb02a 21642 main/binary-amd64/Packages
+ a57e8a8d0e300f17229242a3ecc9478934a66de57dbeaa4ed7712bd73e627fad 3835 main/binary-amd64/Packages.gz

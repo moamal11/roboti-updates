@@ -1,0 +1,295 @@
+Package: robot-desktop
+Version: 0.4.1-7
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ No always-on listening, browser page automation or ESP32 services.
+X-Roboti-Changes: ["تحديثات APT موقّعة مع معاينة الإصدار والحجم والملاحظات", "تنبيه داخل الشريط وتثبيت بموافقة المستخدم ونسخة رجوع", "حفظ التخصيصات وإعداد الشاشة وتوضيح حاجة إعادة الجلسة"]
+Installed-Size: 10411
+Filename: pool/main/r/robot-desktop/robot-desktop_0.4.1-7_all.deb
+Size: 8882246
+SHA256: 69c4c18ba40903dcd684fe4c446a52f37cfb1e63ef028dca56c81e8d3ca030a3
+SHA512: fd9080703a5918d24abe8d623ce056078fa503a873109be4b2e645c9a943bf48fb950b4fc0b0bdbde85975155ead050e5bb2b09ec24079476ede0e1538b2f280
+
+Package: robot-desktop
+Version: 0.5.4-1
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10476
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-1_all.deb
+Size: 8901236
+SHA256: 0e05bef99ab54fac8eb7c4c4aeaa5a17ddd7ab96fd9a1e37a04034f579e87210
+SHA512: 0eef2157bf2a09676f954cdcc20b267a0d4eed9750c4aed8c717bccd96c35a6bb8f72abc8683dc3ab64a022309288f3d6179d89495763efa55276d11bed94165
+
+Package: robot-desktop
+Version: 0.5.4-2
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10477
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-2_all.deb
+Size: 8901456
+SHA256: c0488a156fdc462f82bdf94030c6affb252546801377b1f6561a987e32d50c37
+SHA512: 67783d3703bda143eb0be7196556011d3c01853bc2ee7889138c688590537de819a723c794f2c50b15e66d37d68838f683536e2b9d6873831f36e41433b0e5e8
+
+Package: robot-desktop
+Version: 0.5.4-3
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10472
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-3_all.deb
+Size: 8899868
+SHA256: 0a76c14075590b4c9a6de365a9104dbac8b426982d52cb644fc6b1c0c9eac7c6
+SHA512: 5ec048e3f336ec33ed0eb5c71eeca9c6f7f066a4d6e7dba73fc4dc7c8ad296a67f602e09756b89a77e30ab1072ed3200ed76b712acb855c37f747915b104ac5d
+
+Package: robot-desktop
+Version: 0.5.4-4
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10472
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-4_all.deb
+Size: 8899868
+SHA256: 3839a6ee0ba6556349e484f211e431b50ca0b39cdabb48abadd4c6f125cb67a9
+SHA512: 974b7dbf3acbd3e8ad39172e261e6cd4864db433698a5f0f4048da35949c5bd1de226f0933e3d58e418e0ddae5579bfb8b74f68cbd1d08691a19b5a130f9974a
+
+Package: robot-desktop
+Version: 0.5.4-5
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10473
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-5_all.deb
+Size: 8899934
+SHA256: de2c7b927c422054bc6ef63de49a72caa5b9c55655bd6f842991d14ccdfc5198
+SHA512: fc8858bd10b0daae3f04c26f564518b4a03de58d7d5830c506edc61c3636863f4e1f088d2a74abfe87c3e5bdc009be66daab3cb4953f3cf7a222a301d992dc80
+
+Package: robot-desktop
+Version: 0.5.4-6
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10473
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-6_all.deb
+Size: 8900102
+SHA256: baa76911966c800f8be8d7a62654d5bf61cc11b8feb6f4d9d95a44d2664d5596
+SHA512: 3ee304d3a90a9576f16f45fb50f848a088ddeb625739bff89188aceefe99207316df733aa29249665000dcc1715a12a192ac457d3f806ff77250cbc0d5eff54a
+
+Package: robot-desktop
+Version: 0.5.4-7
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10474
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-7_all.deb
+Size: 8900176
+SHA256: 2a12f0cecdf314512d9a9ded75926ba2bb59597ebe603371f7bfa52bcfa01cd8
+SHA512: 7e3ec897d9a3560caec8f4bb0c2ae624562dab42eda753e422c552aa23952bee06c3cc479930eb837f10744a034744b59c7cc772d63ef13db02a09aacefc3217
+
+Package: robot-desktop
+Version: 0.5.4-8
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10474
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-8_all.deb
+Size: 8900184
+SHA256: d660f0086ac30fa17f43437ed5de41b4dc620bbec0d13ba1fd56288680b3d8a0
+SHA512: 27c89918b7b75371c0f1cb1290b80860ba032008c636b66c180f1d2c7fd7c2b96594fca09b06bb8a8c81d592f2f83da22a6d21f24101ca38e55c9852b5327804
+
+Package: robot-desktop
+Version: 0.5.4-9
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 10476
+Filename: pool/main/r/robot-desktop/robot-desktop_0.5.4-9_all.deb
+Size: 8900882
+SHA256: 1d4bbb413f26e88d6b2f9630e454c69c4a448649b72210a077a9d12b4b84e289
+SHA512: d7c15c30000af3fa2de3768500cdb2618ab08c2b93f8d2aad7b756c4c67c0a0bce6541986906c986001645d354b7ea1d146d38c44df734a1a186bb72dc240845
+
+Package: robot-desktop
+Version: 0.6.0-6
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["التحديثات الموقعة عبر APT؛ فحص دوري وتثبيت بموافقة المستخدم مع حفظ التخصيصات."]
+Installed-Size: 9439
+Filename: pool/main/r/robot-desktop/robot-desktop_0.6.0-6_all.deb
+Size: 7826852
+SHA256: 7585813b39a4515c3ac820facdba93731d5427529bc0d3818a303ba00cf5aff7
+SHA512: 7174fc2cb610a9fa8bc5a22d46c3f7d891b4eac69e0b275269c762babf2c98cfaf63e9be241f5bf29fe575eb464af12ec5bb5edbc24665ba12595514be000eda
+
+Package: robot-desktop
+Version: 0.6.1-1
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["عبارات انتظار عراقية محلية بصوت Tova فور انتهاء التسجيل", "إعادة تصميم المساعد والشات بأيقونات روبوتي"]
+Installed-Size: 10914
+Filename: pool/main/r/robot-desktop/robot-desktop_0.6.1-1_all.deb
+Size: 9142264
+SHA256: 7eac39448fd5344ddddd86e605d59f1fc661f3d35979474c2a854515531ac361
+SHA512: 7bf233d5fe2fa16e3f6fdb3f7e881579a12ce27fcfe96695b153665693cb6086d28e528d469837fa5d9316fedec09efd4fe1dd3b093e28f38d03b45737abc75e
+
+Package: robot-desktop
+Version: 0.6.1-2
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["إظهار كل التطبيقات المفتوحة في الشريط وتمييز النافذة النشطة", "واجهة روبوتي بلا حدود وأزرار مايك موحّدة", "18 عبارة محلية بصوت Tova تبدأ عند اكتمال التسجيل"]
+Installed-Size: 10919
+Filename: pool/main/r/robot-desktop/robot-desktop_0.6.1-2_all.deb
+Size: 9143570
+SHA256: 91d6707b726ee7d3d29660b1267b333b7f2444d278b732e40543147673746ea9
+SHA512: cb7c61df6312782d56f44a8ce94d269b405209ff96fc323fe6a63dd7812a30efadda4fc6668fb54518162ef73f000e4135dde0afe2a4c0873327866f2e273882
+
+Package: robot-desktop
+Version: 0.6.1-3
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Robot Desktop local build <root@localhost>
+Depends: xcompmgr, python3-pyqt5.qtwebsockets, espeak-ng, alsa-utils, x11-xserver-utils, x11-xkb-utils, polkitd, pkexec, libglib2.0-bin, python3-gi, gir1.2-lightdm-1, sudo, xterm, adwaita-icon-theme, python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, openbox, xserver-xorg, dbus-x11, x11-utils, wmctrl, util-linux, fonts-noto-core, pcmanfm, firefox-esr | chromium, lightdm | x-display-manager, plymouth, plymouth-themes, initramfs-tools
+Recommends: xinit, network-manager
+Description: Roboti Arabic desktop session for Debian 13
+ Lightweight Openbox and Qt Widgets session with shared system settings,
+ quick controls and a local Arabic command assistant with optional transcription.
+ Includes an optional Plymouth boot theme; activation is an explicit action.
+ Optional local wake recognition; no browser page automation or ESP32 services.
+X-Roboti-Changes: ["تمييز كل التطبيقات المفتوحة والنافذة النشطة في الشريط", "تصميم جديد لرسائل الشات وأزرار موحّدة بلا حدود", "18 عبارة محلية بصوت Tova تبدأ عند اكتمال التسجيل"]
+Installed-Size: 10923
+Filename: pool/main/r/robot-desktop/robot-desktop_0.6.1-3_all.deb
+Size: 9144126
+SHA256: e07066df9b20e10ba6a27735ae9a7a65cff358e37f2c689624300fe643013e4e
+SHA512: ae37036365ba3a4733ad07170f9dd8e06b1568b4e0fe815e93705d3500f21ed3710a68cb7654176c989ddb507857acbb21c269a17752b81d0e2ac534a60ee2ea
+
+Package: robot-updates-enable
+Version: 0.4.0-1
+Architecture: all
+Section: admin
+Priority: optional
+Maintainer: Roboti local build <root@localhost>
+Depends: robot-desktop (>= 0.4.0-1), python3, python3-apt, apt, gpg, systemd, sudo
+Description: Signed APT updates activation for Roboti
+ Periodic metadata checks, explicit installation and a verified rollback copy.
+ No production URL or signing key is preconfigured.
+Filename: pool/main/r/robot-desktop/robot-updates-enable_0.4.0-1_all.deb
+Size: 1490
+SHA256: b5b91ca621c10887e8e987ec8146f907e1537475ee63d1158e5c00552e29205b
+SHA512: d8241245e519eaf8e79e961c1b25512e9ecad6e465433d0a6d289ae37c598335035981b9f2370fe033afc21426d282f12291655dc10ab0b2d9be240802d5cf47
+
