@@ -1,1 +1,32 @@
-<!doctype html><meta charset="utf-8"><title>Roboti updates</title><h1>Roboti updates</h1><p>Signed APT repository for Debian 13 amd64.</p><a href="roboti-public.asc">Public signing key</a>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحديثات روبوتي</title>
+<style>
+body{background:#12172a;color:#efedfa;font:1rem system-ui,sans-serif;margin:0;padding:24px}
+main{max-width:720px;margin:auto}button,textarea{border:0;border-radius:10px;font:inherit}
+button{background:#a68afa;color:#151027;padding:11px 16px;cursor:pointer}
+textarea{box-sizing:border-box;width:100%;background:#1d253c;color:#efedfa;padding:12px;resize:vertical}
+code{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+</style>
+<main><h1>تحديثات روبوتي</h1>
+<p>على جهاز Dell، انسخ أمر الربط مرة واحدة والصقه في الطرفية.</p>
+<textarea id="setup" dir="ltr" rows="9" readonly aria-label="أمر ربط Dell">d=$(mktemp -d) &amp;&amp; (cd &quot;$d&quot; &amp;&amp; python3 -c &#x27;import sys, urllib.request as u; u.urlretrieve(sys.argv[1],sys.argv[2])&#x27; https://moamal11.github.io/roboti-updates/roboti-public.asc public.asc &amp;&amp; (command -v roboti-update-repository &gt;/dev/null || (python3 -c &#x27;import sys, urllib.request as u; u.urlretrieve(sys.argv[1],sys.argv[2])&#x27; https://moamal11.github.io/roboti-updates/pool/main/r/robot-desktop/robot-updates-enable_0.4.0-1_all.deb enable.deb &amp;&amp; printf &#x27;%s\n&#x27; &#x27;b5b91ca621c10887e8e987ec8146f907e1537475ee63d1158e5c00552e29205b  enable.deb&#x27; | sha256sum -c - &amp;&amp; sudo apt-get install ./enable.deb)) &amp;&amp; sudo roboti-update-repository --url https://moamal11.github.io/roboti-updates --key public.asc --fingerprint 2B8F0EFE5359065965D1EFDD204DF9077AE21C11 &amp;&amp; sudo systemctl start --no-block roboti-updates-check.service)</textarea>
+<p><button id="copy">انسخ أمر الربط</button> <span id="status" role="status"></span></p>
+<p>بعدها افتح <strong>الإعدادات ← التحديثات ← تحقق الآن</strong>.</p>
+<p>بصمة مفتاح روبوتي العام <code>2B8F0EFE5359065965D1EFDD204DF9077AE21C11</code></p>
+</main>
+<script>
+const setup = document.getElementById('setup');
+const status = document.getElementById('status');
+document.getElementById('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(setup.value);
+    status.textContent = 'تم النسخ';
+  } catch {
+    setup.select();
+    status.textContent = 'اضغط Ctrl+C لنسخ الأمر المحدد';
+  }
+});
+</script>
+</html>
