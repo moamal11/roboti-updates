@@ -8,15 +8,15 @@ Codename: trixie
 Architectures: amd64 all
 Components: main
 Acquire-By-Hash: yes
-Date: Mon, 07 Dec 2026 12:49:51 GMT
-Valid-Until: Wed, 06 Jan 2027 12:51:51 GMT
+Date: Tue, 08 Dec 2026 10:06:15 GMT
+Valid-Until: Thu, 07 Jan 2027 10:08:15 GMT
 SHA256:
- 12abc73617b5f4174aadadb8fd8d18fc5e3eae8d5959c6307a0b5f6fd1dc8167 65867 main/binary-amd64/Packages
- 2b42dba3fcf09110309101e40d4a7e1b819f32260b27b93c61f04266526ec754 9347 main/binary-amd64/Packages.gz
+ 2cfa1dd623d86e07b644817ec012aaeb99e1c0051007967b31582fc2509dfc10 67355 main/binary-amd64/Packages
+ d3bf12fb65e542a3a920315ae42522f7141cac0c738bf44bc8ee52d96be0da32 9614 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQrjw7+U1kGWWXR790gTfkHeuIcEQUCaxar5wAKCRAgTfkHeuIc
-EZfHAQDqFscaRp4c2EEd6/BRY8TphbkRS7CUuZN0Udv3kZkQ+wEA7Q0gwT2CIZJT
-eERhD5r5t8ZGA66sqpxMWIZ6bFxhMAQ=
-=J7cL
+iHUEARYKAB0WIQQrjw7+U1kGWWXR790gTfkHeuIcEQUCaxfXDwAKCRAgTfkHeuIc
+Ea+CAP9+a360ty9S9oXfm8+4vpFyEgehuT/lIW68emIy9boo/wEA5dGVEASA/aYm
+xM8lp3CIsUIHBVZn+NxJaCU8KR/nuQA=
+=WarC
 -----END PGP SIGNATURE-----
